@@ -6,13 +6,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="A lightweight one-page portfolio website built with semantic HTML, Tailwind CSS, and vanilla JavaScript.">
+    content="Péter Madácsi builds Astro and Webflow sites for agencies: white-label development from your design files, overflow help when the team is full, or a monthly retainer.">
   <title>Portfolio – Peter Madacsi</title>
   <link rel="icon" href="https://assets.madacsipeter.hu/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/styles.css?v=ed60ae31">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css?v=0654eae0">
   <!-- PostHog -->
   <script>
     !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Li Ai init Qi Yi Rr Ji tn Zi capture calculateEventProperties an register register_once register_for_session unregister unregister_for_session cn getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync dn identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty ln nn createPersonProfile setInternalOrTestUser hn Vi pn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing en debug Lr un getPageViewId captureTraceFeedback captureTraceMetric Ui".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -25,555 +25,321 @@
 <!-- End PostHog -->
 </head>
 
-<body class="min-h-screen bg-background text-foreground antialiased">
-  <main class="relative min-h-screen px-3 pt-3 pb-6 md:p-6">
-    <section class="relative flex hero-viewport items-center justify-center rounded-[0.4rem] bg-section px-3 py-6 md:p-6"
-      aria-label="Hero">
-      <img class="absolute left-3 top-6 h-14 w-auto md:left-6" src="https://assets.madacsipeter.hu/logo.svg"
-        alt="Logo" loading="eager">
-
-      <div class="flex flex-col items-center text-center">
-        <h1 class="text-base font-semibold tracking-[0.08em]">Hi, Peter here.</h1>
-
-        <img class="mt-9 h-28 w-28 rounded-[0.4rem] object-cover"
-          src="https://assets.madacsipeter.hu/profile.webp" alt="Portrait of Peter Madacsi" loading="eager">
-
-        <p class="mt-6 flex items-center justify-center gap-2">
-          <img class="h-[1.1875rem] w-[6.75rem]"
-            src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow logo" loading="eager">
-          <span class="text-xl font-medium text-white">developer</span>
-        </p>
-
-        <p class="mt-3 text-[0.875rem] font-normal italic tracking-[0.08em]">Shipping Webflow sites since 2020</p>
-
-        <div class="mt-9 flex items-center justify-center gap-2">
-          <a class="rounded-[0.125rem] transition-opacity hover:opacity-80 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-            href="https://www.linkedin.com/in/p%C3%A9ter-mad%C3%A1csi-ab28ab193/" target="_blank" rel="noopener noreferrer"
-            aria-label="Visit Peter Madacsi on LinkedIn">
-            <img class="h-6 w-6" src="https://assets.madacsipeter.hu/linkedin-icon.svg" alt="LinkedIn profile of Peter Madacsi" loading="eager">
-          </a>
-          <a class="rounded-[0.125rem] transition-opacity hover:opacity-80 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-            href="mailto:madacsi.peter.98@gmail.com" aria-label="Email Peter Madacsi">
-            <img class="h-6 w-6" src="https://assets.madacsipeter.hu/email-icon.svg" alt="Email of Peter Madacsi" loading="eager">
-          </a>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="page">
+    <main id="content">
+      <section class="hero" aria-label="Intro">
+        <header>
+          <nav class="flex items-center justify-between gap-4" aria-label="Primary">
+            <img src="https://assets.madacsipeter.hu/logo.svg" alt="Péter Madácsi logo" width="114" height="56" class="h-12 w-auto">
+            <a class="btn-glass btn-glass--primary btn-glass--nav" href="mailto:madacsi.peter.98@gmail.com">Get in touch</a>
+          </nav>
+        </header>
+        <div class="hero-intro">
+          <p class="greeting">Hi, Peter here.</p>
+          <img class="portrait mt-7" src="https://assets.madacsipeter.hu/profile.webp" alt="Portrait of Péter Madácsi" width="112" height="112" fetchpriority="high" decoding="async">
+          <h1 class="headline">Your agency's <span class="whitespace-nowrap"><svg class="brand-mark" aria-hidden="true" focusable="false" viewBox="0 0 85 107" fill="none"> <path d="M27.5894 91.1365C22.7555 86.7178 21.3444 77.4335 23.3583 70.7072C26.8503 74.948 31.6888 76.2914 36.7005 77.0497C44.4375 78.2199 52.0359 77.7822 59.2232 74.2459C60.0454 73.841 60.8052 73.3027 61.7036 72.7574C62.378 74.714 62.5535 76.6892 62.318 78.6996C61.7452 83.5957 59.3086 87.3778 55.4332 90.2448C53.8835 91.3916 52.2437 92.4167 50.6432 93.4979C45.7262 96.8213 44.3959 100.718 46.2435 106.386C46.2874 106.525 46.3267 106.663 46.426 107C43.9155 105.876 42.0817 104.24 40.6845 102.089C39.2087 99.8193 38.5066 97.3081 38.4696 94.5909C38.4511 93.2686 38.4511 91.9345 38.2733 90.6309C37.8391 87.4527 36.3471 86.0297 33.5364 85.9478C30.6518 85.8636 28.37 87.6469 27.7649 90.4554C27.7187 90.6707 27.6517 90.8837 27.5847 91.1341L27.5894 91.1365Z" fill="#ffffff" /> <path d="M27.5894 91.1365C22.7555 86.7178 21.3444 77.4335 23.3583 70.7072C26.8503 74.948 31.6888 76.2914 36.7005 77.0497C44.4375 78.2199 52.0359 77.7822 59.2232 74.2459C60.0454 73.841 60.8052 73.3027 61.7036 72.7574C62.378 74.714 62.5535 76.6892 62.318 78.6996C61.7452 83.5957 59.3086 87.3778 55.4332 90.2448C53.8835 91.3916 52.2437 92.4167 50.6432 93.4979C45.7262 96.8213 44.3959 100.718 46.2435 106.386C46.2874 106.525 46.3267 106.663 46.426 107C43.9155 105.876 42.0817 104.24 40.6845 102.089C39.2087 99.8193 38.5066 97.3081 38.4696 94.5909C38.4511 93.2686 38.4511 91.9345 38.2733 90.6309C37.8391 87.4527 36.3471 86.0297 33.5364 85.9478C30.6518 85.8636 28.37 87.6469 27.7649 90.4554C27.7187 90.6707 27.6517 90.8837 27.5847 91.1341L27.5894 91.1365Z" fill="url(#mp-astro-flame-gradient)" /> <path d="M0 69.5866C0 69.5866 14.3139 62.6137 28.6678 62.6137L39.4901 29.1204C39.8953 27.5007 41.0783 26.3999 42.4139 26.3999C43.7495 26.3999 44.9325 27.5007 45.3377 29.1204L56.1601 62.6137C73.1601 62.6137 84.8278 69.5866 84.8278 69.5866C84.8278 69.5866 60.5145 3.35233 60.467 3.21944C59.7692 1.2612 58.5911 0 57.0029 0H27.8274C26.2392 0 25.1087 1.2612 24.3634 3.21944C24.3108 3.34983 0 69.5866 0 69.5866Z" fill="#ffffff" /> <defs> <linearGradient id="mp-astro-flame-gradient" x1="22.4702" y1="107" x2="69.1451" y2="84.9468" gradientUnits="userSpaceOnUse"> <stop stop-color="#D83333" /> <stop offset="1" stop-color="#F041FF" /> </linearGradient> </defs> </svg>Astro</span> and <span class="whitespace-nowrap"><svg class="brand-mark brand-mark--webflow" aria-hidden="true" focusable="false" viewBox="0 0 29 19" fill="none"> <path fill-rule="evenodd" clip-rule="evenodd" d="M28.8562 0.5L19.6486 18.5H11L14.8534 11.04H14.6805C11.5015 15.1668 6.7583 17.8835 0 18.5V11.1433C0 11.1433 4.32345 10.8879 6.86508 8.21575H0V0.500142H7.71561V6.84612L7.88878 6.84541L11.0417 0.500142H16.8768V6.80588L17.0499 6.8056L20.3211 0.5H28.8562Z" fill="#146EF5" /> </svg>Webflow</span> developer, on call.</h1>
+          <div class="cta-row">
+            <a class="btn-glass btn-glass--primary" href="mailto:madacsi.peter.98@gmail.com?subject=Project%20for%20Peter">Send a project brief</a>
+            <a class="btn-glass btn-glass--secondary" href="#work">See recent builds</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <p class="stat-num">7 years</p>
+              <p class="stat-label">building websites</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num">40+</p>
+              <p class="stat-label">sites shipped</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num">3 years</p>
+              <p class="stat-label">with the same agency</p>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <section class="block" aria-label="How I work">
+        <div class="panel-grid panel-grid--facts">
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="7.5" cy="7.5" r="1.25" fill="currentColor" /></svg>
+              <p class="panel-title">White-label</p>
+              <p class="panel-text">Built under your brand, NDA on request.</p>
+            </div>
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2.75" y="3.75" width="18.5" height="16.5" rx="1.5" stroke="currentColor" stroke-width="1.5" /><path d="M2.75 8.5h18.5" stroke="currentColor" stroke-width="1.5" /><circle cx="5.5" cy="6.15" r="0.75" fill="currentColor" /><circle cx="8" cy="6.15" r="0.75" fill="currentColor" /><path d="M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <p class="panel-title">Design in, Website out</p>
+              <p class="panel-text">Your designers&#x27; layouts, built as drawn.</p>
+            </div>
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 3v4M22 5h-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+              <p class="panel-title">AI-assisted, human-controlled</p>
+              <p class="panel-text">I review and control what I ship so that you never get AI slop.</p>
+            </div>
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 22h14M5 2h14M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <p class="panel-title">Built to last</p>
+              <p class="panel-text">Scales with new pages, easy to maintain.</p>
+            </div>
+        </div>
+      </section>
+
+      <div class="glow-anchor" aria-hidden="true">
+        <div class="glow"></div>
       </div>
-    </section>
 
-    <div class="bg-gradient-circle-anchor" aria-hidden="true">
-      <div class="bg-gradient-circle"></div>
-    </div>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: Labocorp Group">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://www.labocorpgroup.com/" target="_blank" rel="noopener noreferrer"
-        aria-label="Visit the Labocorp Group website" data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/labocorp-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/Labocorp-comp.mp4" type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-              <span>Selected work: Labocorp &bull;&nbsp;</span>
-            </div>
-          </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
+      <section id="work" class="block" aria-labelledby="work-heading">
+        <div class="work-heading">
+          <h2 id="work-heading" class="section-heading">Recent builds</h2>
         </div>
-      </a>
-    </section>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: Absolvo">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://www.absolvo.eu/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Absolvo website"
-        data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/absolvo-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/Absolvo-comp.mp4" type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
-              <span>Selected work: Absolvo &bull;&nbsp;</span>
+        <article class="work-card block">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/luminosa-desktop.webp" alt="Luminosa Film homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">01 / Selected work</p>
+              <h3 class="work-title">Luminosa Film</h3>
+              <div class="stack"><span class="stack-badge"><svg aria-label="Astro" role="img" viewBox="40 36 380.5 100" fill="none"> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="white" /> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="url(#astro-wordmark-0)" /> <path d="M40 101.034C40 101.034 53.3775 94.5177 66.7924 94.5177L76.9068 63.2155C77.2855 61.7017 78.3911 60.6729 79.6393 60.6729C80.8875 60.6729 81.9932 61.7017 82.3719 63.2155L92.4862 94.5177C108.374 94.5177 119.279 101.034 119.279 101.034C119.279 101.034 96.5558 39.133 96.5114 39.0088C95.8592 37.1787 94.7583 36 93.274 36H66.007C64.5227 36 63.4662 37.1787 62.7696 39.0088C62.7205 39.1307 40 101.034 40 101.034Z" fill="white" /> <path d="M181.043 81.1227C181.043 86.6079 174.22 89.8838 164.773 89.8838C158.624 89.8838 156.45 88.3601 156.45 85.1604C156.45 81.8083 159.149 80.2085 165.297 80.2085C170.846 80.2085 175.569 80.2846 181.043 80.9703V81.1227ZM181.118 74.3423C177.744 73.5805 172.645 73.1234 166.572 73.1234C148.877 73.1234 140.555 77.3135 140.555 87.065C140.555 97.1975 146.253 101.083 159.449 101.083C170.621 101.083 178.193 98.2641 180.968 91.3313H181.417C181.342 93.0074 181.268 94.6834 181.268 95.9785C181.268 99.5592 181.867 99.8639 184.791 99.8639H198.587C197.837 97.7308 197.388 91.7122 197.388 86.5317C197.388 80.9703 197.612 76.7802 197.612 71.1426C197.612 59.6388 190.715 52.3251 169.121 52.3251C159.824 52.3251 149.477 53.925 141.605 56.2867C142.354 59.4102 143.404 65.7335 143.929 69.8474C150.752 66.6477 160.424 65.2764 167.922 65.2764C178.268 65.2764 181.118 67.6381 181.118 72.4377V74.3423Z" fill="white" /> <path d="M218.971 84.3224C217.097 84.5509 214.547 84.5509 211.923 84.5509C209.149 84.5509 206.6 84.4748 204.875 84.2462C204.875 84.8557 204.8 85.5413 204.8 86.1508C204.8 95.6738 211.024 101.235 232.917 101.235C253.535 101.235 260.208 95.75 260.208 86.0746C260.208 76.9325 255.785 72.4377 236.216 71.4473C220.995 70.7616 219.646 69.0856 219.646 67.181C219.646 64.9717 221.595 63.8289 231.792 63.8289C242.364 63.8289 245.213 65.2764 245.213 68.3238V69.0094C246.713 68.9332 249.412 68.8571 252.186 68.8571C254.81 68.8571 257.659 68.9332 259.309 69.0856C259.309 68.3999 259.384 67.7905 259.384 67.2572C259.384 56.0581 250.086 52.4013 232.092 52.4013C211.848 52.4013 205.025 57.3533 205.025 67.0286C205.025 75.7136 210.499 81.1227 229.918 81.9607C244.238 82.4178 245.813 84.0177 245.813 86.227C245.813 88.5887 243.489 89.6553 233.442 89.6553C221.895 89.6553 218.971 88.0554 218.971 84.7795V84.3224Z" fill="white" /> <path d="M284.955 44.1734C279.482 49.2778 269.66 54.3821 264.187 55.7534C264.262 58.5722 264.262 63.7527 264.262 66.5715L269.285 66.6477C269.21 72.0568 269.135 78.6086 269.135 82.9511C269.135 93.0835 274.458 100.702 291.028 100.702C298.001 100.702 302.65 99.9401 308.423 98.7212C307.823 94.9881 307.148 89.2743 306.923 84.9319C303.475 86.0746 299.126 86.6841 294.327 86.6841C287.654 86.6841 284.955 84.8557 284.955 79.599C284.955 75.028 284.955 70.7616 285.03 66.8001C293.578 66.8763 302.125 67.0286 307.148 67.181C307.073 63.2194 307.223 57.5056 307.448 53.6964C300.176 53.8488 292.003 53.925 285.255 53.925C285.33 50.5729 285.405 47.3732 285.48 44.1734H284.955Z" fill="white" /> <path d="M329.736 64.286C329.811 60.3244 329.886 56.9724 329.961 53.6964H314.89C315.115 60.2483 315.115 66.9525 315.115 76.7802C315.115 86.6079 315.04 93.3883 314.89 99.8639H332.135C331.835 95.2929 331.76 87.5983 331.76 81.0465C331.76 70.6855 335.959 67.7143 345.481 67.7143C349.905 67.7143 353.054 68.2476 355.828 69.238C355.903 65.3526 356.653 57.8104 357.102 54.4583C354.253 53.6203 351.104 53.087 347.28 53.087C339.108 53.0108 333.11 56.3629 330.336 64.3622L329.736 64.286Z" fill="white" /> <path d="M404.808 76.4754C404.808 84.7795 398.81 88.6649 389.363 88.6649C379.991 88.6649 373.993 85.008 373.993 76.4754C373.993 67.9428 380.066 64.7431 389.363 64.7431C398.735 64.7431 404.808 68.1714 404.808 76.4754ZM420.478 76.0945C420.478 59.5626 407.582 52.1728 389.363 52.1728C371.069 52.1728 358.623 59.5626 358.623 76.0945C358.623 92.5503 370.244 101.388 389.288 101.388C408.482 101.388 420.478 92.5503 420.478 76.0945Z" fill="white" /> <defs> <linearGradient id="astro-wordmark-0" x1="61.0003" y1="136" x2="104.622" y2="115.39" gradientUnits="userSpaceOnUse"> <stop stop-color="#D83333" /> <stop offset="1" stop-color="#F041FF" /> </linearGradient> </defs> </svg></span><span class="stack-badge"><svg aria-label="Sanity" role="img" viewBox="0 0 435 154" fill="none"> <path d="M44.883 52.4463C33.4181 43.7972 21.8121 37.1021 21.8121 27.3381C21.8121 21.482 26.9827 15.4851 34.1181 15.4851C46.983 15.4851 54.5302 28.8754 61.942 45.6103H66.5538V7.11182H34.3946C7.82952 7.11182 0 23.1543 0 35.7055C0 52.1647 13.5649 61.9287 28.9416 73.365C39.7064 81.3158 48.7948 88.7092 48.7948 97.2175C48.7948 106.424 42.5006 111.723 34.5299 111.723C26.0004 111.723 13.4178 100.562 4.60595 77.4137H0V120.096H36.777C59.4302 120.096 70.7539 102.24 71.1716 87.876C71.7304 71.1411 57.3302 61.7937 44.883 52.4463Z" fill="#ffffff" /> <path d="M145.002 106.841V61.7878C145.002 42.2598 132.837 37.1021 115.219 37.1021H83.8952L84.0364 68.9054H89.2071C94.6601 55.3743 102.49 45.4754 110.878 45.4754C118.149 45.4754 121.366 51.7539 121.366 58.3082V64.4459C109.619 71.4227 78.301 77.2788 78.301 98.4791C78.301 110.754 86.8306 120.935 99.2778 120.935C110.043 120.935 117.454 113.958 121.231 105.732C121.931 112.568 126.402 120.096 136.614 120.096H152.696V113.958C147.525 113.958 145.008 110.473 145.008 106.847L145.002 106.841ZM120.949 99.8639C118.713 103.074 115.213 106.7 111.019 106.7C105.148 106.7 101.372 102.234 101.372 93.3096C101.372 83.129 115.072 76.5746 120.949 71.6926V99.8697V99.8639Z" fill="#ffffff" /> <path d="M270.145 28.4529C279.092 28.4529 284.686 22.1744 284.686 14.0885C284.686 6.00274 279.092 0 270.145 0C261.198 0 255.462 5.99688 255.462 14.0885C255.462 22.1802 261.474 28.4529 270.145 28.4529Z" fill="#ffffff" /> <path d="M409.135 37.102V43.2397C417.947 43.2397 420.459 47.84 416.129 60.2563L405.641 88.5683L392.217 54.1186C389.141 47.4234 390.817 43.2397 397.252 43.2397V37.102H330.557V9.20654H324.263C322.446 18.6889 312.516 37.102 295.598 37.102V43.2397H306.504V100.568C306.504 110.191 309.722 121.07 328.457 121.07H357.54V89.5482H352.37C350.269 96.9417 345.94 111.723 336.569 111.723C331.399 111.723 330.557 106.002 330.557 101.401V45.8861H357.264C360.481 45.8861 363.834 46.3027 365.511 50.2106L393.894 120.231C388.441 132.647 379.07 134.595 362.293 129.437V153.988C366.629 153.988 377.811 154.129 379.77 153.572C390.817 150.362 398.364 128.745 401.441 120.378L425.488 55.521C428.147 48.4092 430.382 43.2456 434.994 43.2456V37.1079H409.129L409.135 37.102Z" fill="#ffffff" /> <path d="M237.703 106.841V59.2764C237.703 44.3546 230.574 35.4238 216.45 35.4238C204.009 35.4238 196.803 44.0319 191.279 52.0414V37.0961H159.396V43.2338C164.849 43.2338 167.226 46.5785 167.226 50.4864V106.835C167.226 110.602 164.432 113.947 159.396 113.947V120.084H199.109V113.947C194.073 113.947 191.279 110.602 191.279 106.835V59.646C194.503 55.3743 198.214 50.7681 204.42 50.7681C210.291 50.7681 213.65 55.5093 213.65 61.2303V106.841C213.65 110.608 210.856 113.952 205.82 113.952V120.09H245.533V113.952C240.497 113.952 237.703 110.608 237.703 106.841Z" fill="#ffffff" /> <path d="M284.127 106.841V37.1021H252.245V43.2398C257.698 43.2398 260.074 46.5844 260.074 50.4923V106.841C260.074 110.608 257.28 113.952 252.245 113.952V120.09H291.957V113.952C286.922 113.952 284.127 110.608 284.127 106.841Z" fill="#ffffff" /> </svg></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Tasnadi</dd>
+                <dt>Sector</dt>
+                <dd>Film production: documentaries, oral history, promo films</dd>
+                <dt>My role</dt>
+                <dd>Astro build with integrated Sanity CMS</dd>
+              </dl>
+              <a class="live-link" href="https://www.luminosafilm.hu/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
             </div>
           </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: Axoflow">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://axoflow.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Axoflow website"
-        data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/axoflow-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/Axoflow-comp.mp4" type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-              <span>Selected work: Axoflow &bull;&nbsp;</span>
-            </div>
-          </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Duotone &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: VivienM Fitness">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://www.hormonabyvivien.hu/" target="_blank" rel="noopener noreferrer"
-        aria-label="Visit the VivienM Fitness website" data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/vivienm-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/VivienM-comp.mp4" type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-              <span>Selected work: VivienM Fitness &bull;&nbsp;</span>
-            </div>
-          </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tasnadi &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: Gaston">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://gaston.hu/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Gaston website"
-        data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/gaston-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/Gaston-comp.mp4" type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-              <span>Selected work: Gaston &bull;&nbsp;</span>
-            </div>
-          </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <section class="mt-3 md:mt-6" aria-label="Featured work: Group Tour Shop">
-      <a class="work-link relative block section-viewport overflow-hidden rounded-[0.4rem] bg-section px-3 py-6 md:p-6 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-        href="https://www.grouptourshop.com/" target="_blank" rel="noopener noreferrer"
-        aria-label="Visit the Group Tour Shop website" data-work-link>
-        <img class="absolute inset-0 h-full w-full object-cover md:hidden"
-          src="https://assets.madacsipeter.hu/mobile-screenshots/grouptourshop-mobile.webp" alt=""
-          aria-hidden="true" loading="lazy" decoding="async">
-        <video class="absolute inset-0 hidden h-full w-full object-cover md:block" autoplay muted loop playsinline
-          preload="metadata" aria-hidden="true">
-          <source src="https://assets.madacsipeter.hu/video/GroupTourShop-comp.mp4"
-            type="video/mp4">
-        </video>
-
-        <div class="work-cursor-label" aria-hidden="true">
-          <div class="work-cursor-marquee">
-            <div class="work-cursor-marquee-track">
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-              <span>Selected work: Group Tour Shop &bull;&nbsp;</span>
-            </div>
-          </div>
-
-          <div class="work-cursor-action">
-            <span>Open live site</span>
-            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M4.03096 8.91694L19.508 4.58294C19.5934 4.55903 19.6838 4.5583 19.7696 4.58084C19.8555 4.60338 19.9338 4.64837 19.9965 4.71119C20.0592 4.77401 20.1041 4.85239 20.1265 4.93829C20.1489 5.02418 20.148 5.11449 20.124 5.19994L15.791 20.6759C15.7634 20.7755 15.7057 20.8641 15.6258 20.9295C15.5459 20.9949 15.4476 21.034 15.3446 21.0413C15.2416 21.0487 15.1388 21.0239 15.0504 20.9705C14.962 20.9171 14.8923 20.8376 14.851 20.7429L11.603 13.3609C11.5528 13.2462 11.4615 13.1545 11.347 13.1039L3.96496 9.85594C3.87031 9.81464 3.79077 9.74505 3.73726 9.65672C3.68375 9.56839 3.65891 9.46566 3.66615 9.36264C3.67338 9.25963 3.71233 9.16137 3.77766 9.08139C3.84298 9.0014 3.93147 8.94461 4.03096 8.91694Z"
-                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </div>
-
-          <div class="work-cursor-marquee work-cursor-marquee--bottom">
-            <div class="work-cursor-marquee-track">
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-              <span>Design by Tour Axis &bull; Built by Peter Madacsi &bull;&nbsp;</span>
-            </div>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <div class="bg-gradient-circle-anchor" aria-hidden="true">
-      <div class="bg-gradient-circle"></div>
-    </div>
-
-    <section class="mt-3 rounded-[0.4rem] bg-section py-16 px-3 md:mt-6 md:px-6 md:py-32" aria-labelledby="about-heading">
-      <h2 id="about-heading"
-        class="text-center text-base font-semibold uppercase leading-[1.4] tracking-[0.0625rem] text-white">About my
-        Webflow service</h2>
-
-      <div class="about-grid mt-12">
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="document" aria-hidden="true"></span>
-          <h3 class="about-card__title">Clean, scalable class system</h3>
-          <p class="about-card__text">I use Finsweet's Client First framework to ensure that the site can be easily
-            updated
-            and scaled by any Webflow developer.</p>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="chat" aria-hidden="true"></span>
-          <h3 class="about-card__title">Clear, accurate communication</h3>
-          <p class="about-card__text">I will respond quickly, tell you everything you need to know and answer questions
-            as
-            clearly as possible.</p>
+        <article class="work-card block work-card--flip">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/paprika-desktop.webp" alt="Paprika Advertising homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">02 / Selected work</p>
+              <h3 class="work-title">Paprika Advertising</h3>
+              <div class="stack"><span class="stack-badge"><svg aria-label="Astro" role="img" viewBox="40 36 380.5 100" fill="none"> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="white" /> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="url(#astro-wordmark-1)" /> <path d="M40 101.034C40 101.034 53.3775 94.5177 66.7924 94.5177L76.9068 63.2155C77.2855 61.7017 78.3911 60.6729 79.6393 60.6729C80.8875 60.6729 81.9932 61.7017 82.3719 63.2155L92.4862 94.5177C108.374 94.5177 119.279 101.034 119.279 101.034C119.279 101.034 96.5558 39.133 96.5114 39.0088C95.8592 37.1787 94.7583 36 93.274 36H66.007C64.5227 36 63.4662 37.1787 62.7696 39.0088C62.7205 39.1307 40 101.034 40 101.034Z" fill="white" /> <path d="M181.043 81.1227C181.043 86.6079 174.22 89.8838 164.773 89.8838C158.624 89.8838 156.45 88.3601 156.45 85.1604C156.45 81.8083 159.149 80.2085 165.297 80.2085C170.846 80.2085 175.569 80.2846 181.043 80.9703V81.1227ZM181.118 74.3423C177.744 73.5805 172.645 73.1234 166.572 73.1234C148.877 73.1234 140.555 77.3135 140.555 87.065C140.555 97.1975 146.253 101.083 159.449 101.083C170.621 101.083 178.193 98.2641 180.968 91.3313H181.417C181.342 93.0074 181.268 94.6834 181.268 95.9785C181.268 99.5592 181.867 99.8639 184.791 99.8639H198.587C197.837 97.7308 197.388 91.7122 197.388 86.5317C197.388 80.9703 197.612 76.7802 197.612 71.1426C197.612 59.6388 190.715 52.3251 169.121 52.3251C159.824 52.3251 149.477 53.925 141.605 56.2867C142.354 59.4102 143.404 65.7335 143.929 69.8474C150.752 66.6477 160.424 65.2764 167.922 65.2764C178.268 65.2764 181.118 67.6381 181.118 72.4377V74.3423Z" fill="white" /> <path d="M218.971 84.3224C217.097 84.5509 214.547 84.5509 211.923 84.5509C209.149 84.5509 206.6 84.4748 204.875 84.2462C204.875 84.8557 204.8 85.5413 204.8 86.1508C204.8 95.6738 211.024 101.235 232.917 101.235C253.535 101.235 260.208 95.75 260.208 86.0746C260.208 76.9325 255.785 72.4377 236.216 71.4473C220.995 70.7616 219.646 69.0856 219.646 67.181C219.646 64.9717 221.595 63.8289 231.792 63.8289C242.364 63.8289 245.213 65.2764 245.213 68.3238V69.0094C246.713 68.9332 249.412 68.8571 252.186 68.8571C254.81 68.8571 257.659 68.9332 259.309 69.0856C259.309 68.3999 259.384 67.7905 259.384 67.2572C259.384 56.0581 250.086 52.4013 232.092 52.4013C211.848 52.4013 205.025 57.3533 205.025 67.0286C205.025 75.7136 210.499 81.1227 229.918 81.9607C244.238 82.4178 245.813 84.0177 245.813 86.227C245.813 88.5887 243.489 89.6553 233.442 89.6553C221.895 89.6553 218.971 88.0554 218.971 84.7795V84.3224Z" fill="white" /> <path d="M284.955 44.1734C279.482 49.2778 269.66 54.3821 264.187 55.7534C264.262 58.5722 264.262 63.7527 264.262 66.5715L269.285 66.6477C269.21 72.0568 269.135 78.6086 269.135 82.9511C269.135 93.0835 274.458 100.702 291.028 100.702C298.001 100.702 302.65 99.9401 308.423 98.7212C307.823 94.9881 307.148 89.2743 306.923 84.9319C303.475 86.0746 299.126 86.6841 294.327 86.6841C287.654 86.6841 284.955 84.8557 284.955 79.599C284.955 75.028 284.955 70.7616 285.03 66.8001C293.578 66.8763 302.125 67.0286 307.148 67.181C307.073 63.2194 307.223 57.5056 307.448 53.6964C300.176 53.8488 292.003 53.925 285.255 53.925C285.33 50.5729 285.405 47.3732 285.48 44.1734H284.955Z" fill="white" /> <path d="M329.736 64.286C329.811 60.3244 329.886 56.9724 329.961 53.6964H314.89C315.115 60.2483 315.115 66.9525 315.115 76.7802C315.115 86.6079 315.04 93.3883 314.89 99.8639H332.135C331.835 95.2929 331.76 87.5983 331.76 81.0465C331.76 70.6855 335.959 67.7143 345.481 67.7143C349.905 67.7143 353.054 68.2476 355.828 69.238C355.903 65.3526 356.653 57.8104 357.102 54.4583C354.253 53.6203 351.104 53.087 347.28 53.087C339.108 53.0108 333.11 56.3629 330.336 64.3622L329.736 64.286Z" fill="white" /> <path d="M404.808 76.4754C404.808 84.7795 398.81 88.6649 389.363 88.6649C379.991 88.6649 373.993 85.008 373.993 76.4754C373.993 67.9428 380.066 64.7431 389.363 64.7431C398.735 64.7431 404.808 68.1714 404.808 76.4754ZM420.478 76.0945C420.478 59.5626 407.582 52.1728 389.363 52.1728C371.069 52.1728 358.623 59.5626 358.623 76.0945C358.623 92.5503 370.244 101.388 389.288 101.388C408.482 101.388 420.478 92.5503 420.478 76.0945Z" fill="white" /> <defs> <linearGradient id="astro-wordmark-1" x1="61.0003" y1="136" x2="104.622" y2="115.39" gradientUnits="userSpaceOnUse"> <stop stop-color="#D83333" /> <stop offset="1" stop-color="#F041FF" /> </linearGradient> </defs> </svg></span><span class="stack-badge"><svg aria-label="Sanity" role="img" viewBox="0 0 435 154" fill="none"> <path d="M44.883 52.4463C33.4181 43.7972 21.8121 37.1021 21.8121 27.3381C21.8121 21.482 26.9827 15.4851 34.1181 15.4851C46.983 15.4851 54.5302 28.8754 61.942 45.6103H66.5538V7.11182H34.3946C7.82952 7.11182 0 23.1543 0 35.7055C0 52.1647 13.5649 61.9287 28.9416 73.365C39.7064 81.3158 48.7948 88.7092 48.7948 97.2175C48.7948 106.424 42.5006 111.723 34.5299 111.723C26.0004 111.723 13.4178 100.562 4.60595 77.4137H0V120.096H36.777C59.4302 120.096 70.7539 102.24 71.1716 87.876C71.7304 71.1411 57.3302 61.7937 44.883 52.4463Z" fill="#ffffff" /> <path d="M145.002 106.841V61.7878C145.002 42.2598 132.837 37.1021 115.219 37.1021H83.8952L84.0364 68.9054H89.2071C94.6601 55.3743 102.49 45.4754 110.878 45.4754C118.149 45.4754 121.366 51.7539 121.366 58.3082V64.4459C109.619 71.4227 78.301 77.2788 78.301 98.4791C78.301 110.754 86.8306 120.935 99.2778 120.935C110.043 120.935 117.454 113.958 121.231 105.732C121.931 112.568 126.402 120.096 136.614 120.096H152.696V113.958C147.525 113.958 145.008 110.473 145.008 106.847L145.002 106.841ZM120.949 99.8639C118.713 103.074 115.213 106.7 111.019 106.7C105.148 106.7 101.372 102.234 101.372 93.3096C101.372 83.129 115.072 76.5746 120.949 71.6926V99.8697V99.8639Z" fill="#ffffff" /> <path d="M270.145 28.4529C279.092 28.4529 284.686 22.1744 284.686 14.0885C284.686 6.00274 279.092 0 270.145 0C261.198 0 255.462 5.99688 255.462 14.0885C255.462 22.1802 261.474 28.4529 270.145 28.4529Z" fill="#ffffff" /> <path d="M409.135 37.102V43.2397C417.947 43.2397 420.459 47.84 416.129 60.2563L405.641 88.5683L392.217 54.1186C389.141 47.4234 390.817 43.2397 397.252 43.2397V37.102H330.557V9.20654H324.263C322.446 18.6889 312.516 37.102 295.598 37.102V43.2397H306.504V100.568C306.504 110.191 309.722 121.07 328.457 121.07H357.54V89.5482H352.37C350.269 96.9417 345.94 111.723 336.569 111.723C331.399 111.723 330.557 106.002 330.557 101.401V45.8861H357.264C360.481 45.8861 363.834 46.3027 365.511 50.2106L393.894 120.231C388.441 132.647 379.07 134.595 362.293 129.437V153.988C366.629 153.988 377.811 154.129 379.77 153.572C390.817 150.362 398.364 128.745 401.441 120.378L425.488 55.521C428.147 48.4092 430.382 43.2456 434.994 43.2456V37.1079H409.129L409.135 37.102Z" fill="#ffffff" /> <path d="M237.703 106.841V59.2764C237.703 44.3546 230.574 35.4238 216.45 35.4238C204.009 35.4238 196.803 44.0319 191.279 52.0414V37.0961H159.396V43.2338C164.849 43.2338 167.226 46.5785 167.226 50.4864V106.835C167.226 110.602 164.432 113.947 159.396 113.947V120.084H199.109V113.947C194.073 113.947 191.279 110.602 191.279 106.835V59.646C194.503 55.3743 198.214 50.7681 204.42 50.7681C210.291 50.7681 213.65 55.5093 213.65 61.2303V106.841C213.65 110.608 210.856 113.952 205.82 113.952V120.09H245.533V113.952C240.497 113.952 237.703 110.608 237.703 106.841Z" fill="#ffffff" /> <path d="M284.127 106.841V37.1021H252.245V43.2398C257.698 43.2398 260.074 46.5844 260.074 50.4923V106.841C260.074 110.608 257.28 113.952 252.245 113.952V120.09H291.957V113.952C286.922 113.952 284.127 110.608 284.127 106.841Z" fill="#ffffff" /> </svg></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Tasnadi</dd>
+                <dt>Sector</dt>
+                <dd>French-Hungarian point-of-sale advertising agency</dd>
+                <dt>My role</dt>
+                <dd>Astro build with integrated Sanity CMS</dd>
+              </dl>
+              <a class="live-link" href="https://paprika-advertising.com/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="lines" aria-hidden="true"></span>
-          <h3 class="about-card__title">High Lighthouse scores</h3>
-          <p class="about-card__text">Sites I build get decent Lighthouse scores in every area.</p>
+        <article class="work-card block">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/biem-desktop.webp" alt="BI-EM Beauty homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">03 / Selected work</p>
+              <h3 class="work-title">BI-EM Beauty</h3>
+              <div class="stack"><span class="stack-badge"><svg aria-label="Astro" role="img" viewBox="40 36 380.5 100" fill="none"> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="white" /> <path d="M65.7846 121.175C61.2669 117.045 59.9481 108.368 61.8303 102.082C65.0939 106.045 69.6158 107.301 74.2997 108.009C81.5305 109.103 88.6318 108.694 95.349 105.389C96.1174 105.011 96.8275 104.507 97.6672 103.998C98.2974 105.826 98.4615 107.672 98.2413 109.551C97.706 114.127 95.4288 117.662 91.8069 120.341C90.3586 121.413 88.8261 122.371 87.3303 123.382C82.7349 126.487 81.4917 130.129 83.2184 135.427C83.2594 135.556 83.2961 135.685 83.389 136C81.0427 134.95 79.3289 133.421 78.023 131.411C76.6438 129.289 75.9876 126.942 75.9531 124.403C75.9358 123.167 75.9358 121.92 75.7696 120.702C75.3638 117.732 73.9694 116.402 71.3426 116.325C68.6467 116.247 66.5141 117.913 65.9486 120.538C65.9054 120.739 65.8428 120.938 65.7803 121.172L65.7846 121.175Z" fill="url(#astro-wordmark-2)" /> <path d="M40 101.034C40 101.034 53.3775 94.5177 66.7924 94.5177L76.9068 63.2155C77.2855 61.7017 78.3911 60.6729 79.6393 60.6729C80.8875 60.6729 81.9932 61.7017 82.3719 63.2155L92.4862 94.5177C108.374 94.5177 119.279 101.034 119.279 101.034C119.279 101.034 96.5558 39.133 96.5114 39.0088C95.8592 37.1787 94.7583 36 93.274 36H66.007C64.5227 36 63.4662 37.1787 62.7696 39.0088C62.7205 39.1307 40 101.034 40 101.034Z" fill="white" /> <path d="M181.043 81.1227C181.043 86.6079 174.22 89.8838 164.773 89.8838C158.624 89.8838 156.45 88.3601 156.45 85.1604C156.45 81.8083 159.149 80.2085 165.297 80.2085C170.846 80.2085 175.569 80.2846 181.043 80.9703V81.1227ZM181.118 74.3423C177.744 73.5805 172.645 73.1234 166.572 73.1234C148.877 73.1234 140.555 77.3135 140.555 87.065C140.555 97.1975 146.253 101.083 159.449 101.083C170.621 101.083 178.193 98.2641 180.968 91.3313H181.417C181.342 93.0074 181.268 94.6834 181.268 95.9785C181.268 99.5592 181.867 99.8639 184.791 99.8639H198.587C197.837 97.7308 197.388 91.7122 197.388 86.5317C197.388 80.9703 197.612 76.7802 197.612 71.1426C197.612 59.6388 190.715 52.3251 169.121 52.3251C159.824 52.3251 149.477 53.925 141.605 56.2867C142.354 59.4102 143.404 65.7335 143.929 69.8474C150.752 66.6477 160.424 65.2764 167.922 65.2764C178.268 65.2764 181.118 67.6381 181.118 72.4377V74.3423Z" fill="white" /> <path d="M218.971 84.3224C217.097 84.5509 214.547 84.5509 211.923 84.5509C209.149 84.5509 206.6 84.4748 204.875 84.2462C204.875 84.8557 204.8 85.5413 204.8 86.1508C204.8 95.6738 211.024 101.235 232.917 101.235C253.535 101.235 260.208 95.75 260.208 86.0746C260.208 76.9325 255.785 72.4377 236.216 71.4473C220.995 70.7616 219.646 69.0856 219.646 67.181C219.646 64.9717 221.595 63.8289 231.792 63.8289C242.364 63.8289 245.213 65.2764 245.213 68.3238V69.0094C246.713 68.9332 249.412 68.8571 252.186 68.8571C254.81 68.8571 257.659 68.9332 259.309 69.0856C259.309 68.3999 259.384 67.7905 259.384 67.2572C259.384 56.0581 250.086 52.4013 232.092 52.4013C211.848 52.4013 205.025 57.3533 205.025 67.0286C205.025 75.7136 210.499 81.1227 229.918 81.9607C244.238 82.4178 245.813 84.0177 245.813 86.227C245.813 88.5887 243.489 89.6553 233.442 89.6553C221.895 89.6553 218.971 88.0554 218.971 84.7795V84.3224Z" fill="white" /> <path d="M284.955 44.1734C279.482 49.2778 269.66 54.3821 264.187 55.7534C264.262 58.5722 264.262 63.7527 264.262 66.5715L269.285 66.6477C269.21 72.0568 269.135 78.6086 269.135 82.9511C269.135 93.0835 274.458 100.702 291.028 100.702C298.001 100.702 302.65 99.9401 308.423 98.7212C307.823 94.9881 307.148 89.2743 306.923 84.9319C303.475 86.0746 299.126 86.6841 294.327 86.6841C287.654 86.6841 284.955 84.8557 284.955 79.599C284.955 75.028 284.955 70.7616 285.03 66.8001C293.578 66.8763 302.125 67.0286 307.148 67.181C307.073 63.2194 307.223 57.5056 307.448 53.6964C300.176 53.8488 292.003 53.925 285.255 53.925C285.33 50.5729 285.405 47.3732 285.48 44.1734H284.955Z" fill="white" /> <path d="M329.736 64.286C329.811 60.3244 329.886 56.9724 329.961 53.6964H314.89C315.115 60.2483 315.115 66.9525 315.115 76.7802C315.115 86.6079 315.04 93.3883 314.89 99.8639H332.135C331.835 95.2929 331.76 87.5983 331.76 81.0465C331.76 70.6855 335.959 67.7143 345.481 67.7143C349.905 67.7143 353.054 68.2476 355.828 69.238C355.903 65.3526 356.653 57.8104 357.102 54.4583C354.253 53.6203 351.104 53.087 347.28 53.087C339.108 53.0108 333.11 56.3629 330.336 64.3622L329.736 64.286Z" fill="white" /> <path d="M404.808 76.4754C404.808 84.7795 398.81 88.6649 389.363 88.6649C379.991 88.6649 373.993 85.008 373.993 76.4754C373.993 67.9428 380.066 64.7431 389.363 64.7431C398.735 64.7431 404.808 68.1714 404.808 76.4754ZM420.478 76.0945C420.478 59.5626 407.582 52.1728 389.363 52.1728C371.069 52.1728 358.623 59.5626 358.623 76.0945C358.623 92.5503 370.244 101.388 389.288 101.388C408.482 101.388 420.478 92.5503 420.478 76.0945Z" fill="white" /> <defs> <linearGradient id="astro-wordmark-2" x1="61.0003" y1="136" x2="104.622" y2="115.39" gradientUnits="userSpaceOnUse"> <stop stop-color="#D83333" /> <stop offset="1" stop-color="#F041FF" /> </linearGradient> </defs> </svg></span><span class="stack-badge"><svg aria-label="Sanity" role="img" viewBox="0 0 435 154" fill="none"> <path d="M44.883 52.4463C33.4181 43.7972 21.8121 37.1021 21.8121 27.3381C21.8121 21.482 26.9827 15.4851 34.1181 15.4851C46.983 15.4851 54.5302 28.8754 61.942 45.6103H66.5538V7.11182H34.3946C7.82952 7.11182 0 23.1543 0 35.7055C0 52.1647 13.5649 61.9287 28.9416 73.365C39.7064 81.3158 48.7948 88.7092 48.7948 97.2175C48.7948 106.424 42.5006 111.723 34.5299 111.723C26.0004 111.723 13.4178 100.562 4.60595 77.4137H0V120.096H36.777C59.4302 120.096 70.7539 102.24 71.1716 87.876C71.7304 71.1411 57.3302 61.7937 44.883 52.4463Z" fill="#ffffff" /> <path d="M145.002 106.841V61.7878C145.002 42.2598 132.837 37.1021 115.219 37.1021H83.8952L84.0364 68.9054H89.2071C94.6601 55.3743 102.49 45.4754 110.878 45.4754C118.149 45.4754 121.366 51.7539 121.366 58.3082V64.4459C109.619 71.4227 78.301 77.2788 78.301 98.4791C78.301 110.754 86.8306 120.935 99.2778 120.935C110.043 120.935 117.454 113.958 121.231 105.732C121.931 112.568 126.402 120.096 136.614 120.096H152.696V113.958C147.525 113.958 145.008 110.473 145.008 106.847L145.002 106.841ZM120.949 99.8639C118.713 103.074 115.213 106.7 111.019 106.7C105.148 106.7 101.372 102.234 101.372 93.3096C101.372 83.129 115.072 76.5746 120.949 71.6926V99.8697V99.8639Z" fill="#ffffff" /> <path d="M270.145 28.4529C279.092 28.4529 284.686 22.1744 284.686 14.0885C284.686 6.00274 279.092 0 270.145 0C261.198 0 255.462 5.99688 255.462 14.0885C255.462 22.1802 261.474 28.4529 270.145 28.4529Z" fill="#ffffff" /> <path d="M409.135 37.102V43.2397C417.947 43.2397 420.459 47.84 416.129 60.2563L405.641 88.5683L392.217 54.1186C389.141 47.4234 390.817 43.2397 397.252 43.2397V37.102H330.557V9.20654H324.263C322.446 18.6889 312.516 37.102 295.598 37.102V43.2397H306.504V100.568C306.504 110.191 309.722 121.07 328.457 121.07H357.54V89.5482H352.37C350.269 96.9417 345.94 111.723 336.569 111.723C331.399 111.723 330.557 106.002 330.557 101.401V45.8861H357.264C360.481 45.8861 363.834 46.3027 365.511 50.2106L393.894 120.231C388.441 132.647 379.07 134.595 362.293 129.437V153.988C366.629 153.988 377.811 154.129 379.77 153.572C390.817 150.362 398.364 128.745 401.441 120.378L425.488 55.521C428.147 48.4092 430.382 43.2456 434.994 43.2456V37.1079H409.129L409.135 37.102Z" fill="#ffffff" /> <path d="M237.703 106.841V59.2764C237.703 44.3546 230.574 35.4238 216.45 35.4238C204.009 35.4238 196.803 44.0319 191.279 52.0414V37.0961H159.396V43.2338C164.849 43.2338 167.226 46.5785 167.226 50.4864V106.835C167.226 110.602 164.432 113.947 159.396 113.947V120.084H199.109V113.947C194.073 113.947 191.279 110.602 191.279 106.835V59.646C194.503 55.3743 198.214 50.7681 204.42 50.7681C210.291 50.7681 213.65 55.5093 213.65 61.2303V106.841C213.65 110.608 210.856 113.952 205.82 113.952V120.09H245.533V113.952C240.497 113.952 237.703 110.608 237.703 106.841Z" fill="#ffffff" /> <path d="M284.127 106.841V37.1021H252.245V43.2398C257.698 43.2398 260.074 46.5844 260.074 50.4923V106.841C260.074 110.608 257.28 113.952 252.245 113.952V120.09H291.957V113.952C286.922 113.952 284.127 110.608 284.127 106.841Z" fill="#ffffff" /> </svg></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Tasnadi</dd>
+                <dt>Sector</dt>
+                <dd>Beauty salon: cosmetics, permanent makeup, nails</dd>
+                <dt>My role</dt>
+                <dd>Astro build with integrated Sanity CMS</dd>
+              </dl>
+              <a class="live-link" href="https://biembeauty.hu/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="checkmark" aria-hidden="true"></span>
-          <h3 class="about-card__title">Long time support</h3>
-          <p class="about-card__text">If you find a bug, or something stops working, just get in touch and I'll help you
-            fix
-            it.</p>
+        <article class="work-card block work-card--flip">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/labocorp-desktop.webp" alt="Labocorp Group homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">04 / Selected work</p>
+              <h3 class="work-title">Labocorp Group</h3>
+              <div class="stack"><span class="stack-badge"><img src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow" width="108" height="19"></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Brand Bar</dd>
+                <dt>Sector</dt>
+                <dd>Investment group: development, energy, consulting</dd>
+                <dt>My role</dt>
+                <dd>Full Webflow build: layout, CMS and interactions</dd>
+              </dl>
+              <a class="live-link" href="https://www.labocorpgroup.com/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="corners" aria-hidden="true"></span>
-          <h3 class="about-card__title">Responsive design</h3>
-          <p class="about-card__text">I build the site so it looks great on all devices. Even if you don't send UI
-            design for
-            mobile!</p>
+        <article class="work-card block">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/absolvo-desktop.webp" alt="Absolvo homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">05 / Selected work</p>
+              <h3 class="work-title">Absolvo</h3>
+              <div class="stack"><span class="stack-badge"><img src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow" width="108" height="19"></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Duotone</dd>
+                <dt>Sector</dt>
+                <dd>Tech M&amp;A and growth capital advisory, CEE</dd>
+                <dt>My role</dt>
+                <dd>Webflow build from Duotone&#x27;s design, with Webflow CMS</dd>
+              </dl>
+              <a class="live-link" href="https://www.absolvo.eu/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="code" aria-hidden="true"></span>
-          <h3 class="about-card__title">Custom code solutions</h3>
-          <p class="about-card__text">If you need something Webflow can't do, I can probably find a workaround.</p>
+        <article class="work-card block work-card--flip">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/axoflow-desktop.webp" alt="Axoflow homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">06 / Selected work</p>
+              <h3 class="work-title">Axoflow</h3>
+              <div class="stack"><span class="stack-badge"><img src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow" width="108" height="19"></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Duotone</dd>
+                <dt>Sector</dt>
+                <dd>Security data platform (SaaS)</dd>
+                <dt>My role</dt>
+                <dd>Webflow build from Duotone&#x27;s design, with Webflow CMS</dd>
+              </dl>
+              <a class="live-link" href="https://axoflow.com/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
-
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="pixels" aria-hidden="true"></span>
-          <h3 class="about-card__title">Pixel-perfect design</h3>
-          <p class="about-card__text">If you provide a pixel-perfect UI design, I will respect your efforts and follow your settings.</p>
+        <article class="work-card block">
+          <div class="work-card__grid">
+            <div class="work-card__shot">
+              <img src="https://assets.madacsipeter.hu/desktop-screenshots/gaston-desktop.webp" alt="Gaston Studio homepage, above the fold" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="work-card__body">
+              <p class="work-kicker">07 / Selected work</p>
+              <h3 class="work-title">Gaston Studio</h3>
+              <div class="stack"><span class="stack-badge"><img src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow" width="108" height="19"></span></div>
+              <dl class="work-meta">
+                <dt>Agency</dt>
+                <dd>Direct</dd>
+                <dt>Sector</dt>
+                <dd>Sound post-production studio</dd>
+                <dt>My role</dt>
+                <dd>Full Webflow build: layout, custom interactions and animations</dd>
+              </dl>
+              <a class="live-link" href="https://gaston.hu/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </div>
         </article>
+      </section>
 
-        <article class="about-card">
-          <span class="about-card__icon" data-about-icon="frames" aria-hidden="true"></span>
-          <h3 class="about-card__title">Animations and interactions</h3>
-          <p class="about-card__text">Need animations that make your site pop? I've got it covered.</p>
-        </article>
+      <div class="glow-anchor" aria-hidden="true">
+        <div class="glow"></div>
       </div>
-    </section>
 
-    <section class="mt-3 rounded-[0.4rem] bg-section py-16 px-3 md:mt-6 md:px-6 md:py-32" aria-labelledby="process-heading">
-      <h2 id="process-heading"
-        class="text-center text-base font-semibold uppercase leading-[1.4] tracking-[0.0625rem] text-white">The process for a new website</h2>
-
-      <div class="process-grid mt-12">
-        <article class="process-card">
-          <svg class="process-card__graphic" viewBox="-12 -17 82 144" fill="none" aria-hidden="true"
-            xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M69.6002 105.6V127H-7.39985V105.6H20.0001V7.6C18.9335 9.19999 17.2001 11 14.8001 13C12.4001 14.8667 9.60015 16.7333 6.40015 18.6C3.33348 20.3333 0.133481 21.8 -3.19985 23C-6.39985 24.2 -9.33319 24.8 -11.9999 24.8V2.79999C-8.39985 2.79999 -4.73319 1.86666 -0.999853 -1.00136e-05C2.73348 -1.86668 6.13348 -4.00001 9.20015 -6.40001C12.4001 -8.93334 14.9335 -11.2 16.8001 -13.2C18.8001 -15.2 19.8668 -16.2667 20.0001 -16.4H44.2001V105.6H69.6002Z"
-              fill="var(--color-deep)" />
-          </svg>
-          <h3 class="process-card__title">Submit your request</h3>
-          <p class="process-card__text">Describe what you need and send me the design files.</p>
-        </article>
-
-        <article class="process-card">
-          <svg class="process-card__graphic" viewBox="-12 -17 102 145" fill="none" aria-hidden="true"
-            xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M-11.9999 127C-11.9999 118.867 -11.4665 111.733 -10.3999 105.6C-9.19985 99.3333 -7.39985 93.8 -4.99985 89C-2.46652 84.0667 0.666814 79.7333 4.40015 76C8.26682 72.2667 12.8668 68.8 18.2001 65.6C23.0001 62.8 28.0001 60.1333 33.2002 57.6C38.4002 55.0667 43.2002 52.4 47.6002 49.6C52.0001 46.8 55.6001 43.5333 58.4001 39.8C61.2001 36.0667 62.6001 31.5333 62.6001 26.2C62.6001 21.9333 61.6668 18.2 59.8001 15C58.0668 11.8 55.4668 9.33333 52.0001 7.6C48.6668 5.73333 44.4668 4.8 39.4001 4.8C33.9335 4.8 28.9335 5.8 24.4001 7.8C19.8668 9.66666 15.8001 11.9333 12.2001 14.6C8.73348 17.2667 5.86682 19.9333 3.60015 22.6L-11.1999 7C-9.73319 5.13333 -7.46652 2.86666 -4.39985 0.199999C-1.33319 -2.46667 2.46681 -5.06668 7.00015 -7.60001C11.5335 -10.2667 16.7335 -12.4667 22.6001 -14.2C28.4668 -15.9333 35.0001 -16.8 42.2001 -16.8C52.4668 -16.8 61.0668 -14.9333 68.0002 -11.2C74.9335 -7.60001 80.2002 -2.60001 83.8001 3.79999C87.4002 10.0667 89.2002 17.2 89.2002 25.2C89.2002 31.4667 88.1335 36.9333 86.0002 41.6C83.8668 46.2667 81.0001 50.3333 77.4001 53.8C73.9335 57.2667 70.0002 60.3333 65.6002 63C61.2002 65.6667 56.8002 68.2 52.4001 70.6C45.0668 74.4667 39.1335 77.9333 34.6002 81C30.0668 83.9333 26.5335 86.7333 24.0001 89.4C21.4668 91.9333 19.6668 94.5333 18.6001 97.2C17.5335 99.8667 16.6668 102.667 16.0001 105.6H89.4001V127H-11.9999Z"
-              fill="var(--color-deep)" />
-          </svg>
-          <h3 class="process-card__title">Estimation</h3>
-          <p class="process-card__text">I will send you an estimate in your currency in no time.</p>
-        </article>
-
-        <article class="process-card">
-          <svg class="process-card__graphic" viewBox="-13 -17 101 146" fill="none" aria-hidden="true"
-            xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M34.4001 128.6C26.6668 128.6 19.6001 127.533 13.2001 125.4C6.93348 123.133 1.53348 120 -2.99985 116C-7.53319 112 -10.8665 107.267 -12.9999 101.8L-0.199852 86C0.733481 89.3333 2.66681 92.6 5.60015 95.8C8.66682 99 12.5335 101.6 17.2001 103.6C22.0001 105.6 27.4668 106.6 33.6002 106.6C39.3335 106.6 44.3335 105.733 48.6001 104C53.0001 102.267 56.4001 99.8667 58.8001 96.8C61.3335 93.6 62.6001 89.8 62.6001 85.4C62.6001 80.6 61.0668 76.5333 58.0001 73.2C54.9335 69.8667 50.5335 67.3333 44.8002 65.6C39.0668 63.8667 32.0668 63 23.8002 63H17.2001V44.6H24.2001C34.6001 44.6 42.9335 42.8667 49.2001 39.4C55.6001 35.9333 58.8001 30.8 58.8001 24C58.8001 19.7333 57.6668 16.1333 55.4002 13.2C53.2668 10.1333 50.3335 7.8 46.6002 6.19999C42.8668 4.59999 38.8002 3.79999 34.4001 3.79999C27.0668 3.79999 20.6668 5.46666 15.2001 8.8C9.86682 12.1333 5.93348 16.3333 3.40015 21.4L-12.1999 4.39999C-9.26652 -6.03994e-06 -5.33319 -3.73334 -0.399853 -6.80001C4.53348 -10 10.1335 -12.4667 16.4001 -14.2C22.6668 -15.9333 29.0668 -16.8 35.6002 -16.8C44.9335 -16.8 53.2668 -15.1333 60.6002 -11.8C67.9335 -8.46667 73.6668 -3.93334 77.8001 1.79999C81.9335 7.39999 84.0001 13.8667 84.0001 21.2C84.0001 26.5333 82.8668 31.4 80.6002 35.8C78.4668 40.0667 75.4001 43.6667 71.4001 46.6C67.4001 49.5333 62.6001 51.6 57.0001 52.8C63.0002 53.8667 68.2668 56.1333 72.8001 59.6C77.3335 63.0667 80.8002 67.3333 83.2002 72.4C85.7335 77.4667 87.0002 83 87.0002 89C87.0002 97.2667 84.6002 104.4 79.8002 110.4C75.1335 116.267 68.8001 120.8 60.8001 124C52.9335 127.067 44.1335 128.6 34.4001 128.6Z"
-              fill="var(--color-deep)" />
-          </svg>
-          <h3 class="process-card__title">Development</h3>
-          <p class="process-card__text">I build the website based on your design.</p>
-        </article>
-
-        <article class="process-card">
-          <svg class="process-card__graphic" viewBox="-16 -15 105 143" fill="none" aria-hidden="true"
-            xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M46.8001 127V93.4H-15.3999V72.2L54.2001 -15H70.6002V72H88.2002V93.4H70.6002V127H46.8001ZM8.80015 72H49.4002V20.8L8.80015 72Z"
-              fill="var(--color-deep)" />
-          </svg>
-          <h3 class="process-card__title">Delivering the website</h3>
-          <p class="process-card__text">You can review the site and ask for changes if needed.</p>
-        </article>
-
-        <article class="process-card">
-          <svg class="process-card__graphic" viewBox="-14 -15 99 145" fill="none" aria-hidden="true"
-            xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M33.0001 129C22.8668 129 13.6668 126.733 5.40015 122.2C-2.73319 117.667 -8.93319 111.467 -13.1999 103.6L0.600148 89.8C4.46681 95.2667 9.26681 99.6667 15.0001 103C20.7335 106.333 26.8002 108 33.2002 108C38.5335 108 43.2001 106.867 47.2001 104.6C51.3335 102.333 54.5335 99.2667 56.8002 95.4C59.2002 91.4 60.4002 86.8 60.4002 81.6C60.4002 76.5333 59.2668 72.0667 57.0001 68.2C54.7335 64.3333 51.6668 61.3333 47.8001 59.2C44.0668 57.0667 39.7335 56 34.8001 56C30.0001 56 25.4668 57.0667 21.2001 59.2C17.0668 61.3333 13.7335 64.3333 11.2001 68.2H-9.79985L6.40015 -15H76.0001V6.59999H23.8002L17.0001 43C19.1335 40.7333 21.9335 38.9333 25.4001 37.6C29.0001 36.2667 33.2001 35.6 38.0001 35.6C46.9335 35.6 54.8668 37.5333 61.8002 41.4C68.8668 45.2667 74.4002 50.6 78.4002 57.4C82.5335 64.2 84.6002 72.1333 84.6002 81.2C84.6002 90.5333 82.3335 98.8 77.8001 106C73.2668 113.2 67.1335 118.867 59.4001 123C51.6668 127 42.8668 129 33.0001 129Z"
-              fill="var(--color-deep)" />
-          </svg>
-          <h3 class="process-card__title">Launch</h3>
-          <p class="process-card__text">We make your new website live and available.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="mt-3 rounded-[0.4rem] bg-section py-16 px-3 md:mt-6 md:px-6 md:py-32" aria-labelledby="hire-heading">
-      <h2 id="hire-heading"
-        class="text-center text-base font-semibold uppercase leading-[1.4] tracking-[0.0625rem] text-white">Hire me</h2>
-
-      <div class="mt-12 flex flex-col items-center text-center">
-        <div class="relative -right-[2rem] flex items-center justify-center gap-4 md:-right-[3.5rem]">
-          <img class="h-16 w-16 rounded-[0.4rem] object-cover md:h-28 md:w-28"
-            src="https://assets.madacsipeter.hu/profile.webp" alt="Portrait of Peter Madacsi"
-            width="112" height="112" loading="lazy" decoding="async">
-          <img class="h-16 w-auto md:h-28"
-            src="https://assets.madacsipeter.hu/logo.svg" alt="" height="112"
-            aria-hidden="true">
+      <section id="ways" class="block" aria-labelledby="ways-heading">
+        <div class="ways-heading">
+          <h2 id="ways-heading" class="section-heading">Ways to work together</h2>
         </div>
+        <div class="panel-grid panel-grid--ways">
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2zM9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <h3 class="panel-title">One-off build</h3>
+              <p class="panel-text">A defined project from your design file, at a fixed quote agreed before I start.</p>
+            </div>
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5" /><path d="M19 8v6M22 11h-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+              <h3 class="panel-title">Overflow help</h3>
+              <p class="panel-text">Extra hands when your team is at capacity. Billed hourly, no long commitment.</p>
+            </div>
+            <div class="panel-item">
+              <svg class="panel-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3.25" y="4.75" width="17.5" height="16" rx="1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M3.25 9.5h17.5M8 2.75v4M16 2.75v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M14.75 13.25a3 3 0 1 0 .6 3.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 12.25v1.75h-1.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <h3 class="panel-title">Monthly retainer</h3>
+              <p class="panel-text">Reserved hours every month and priority turnaround, for agencies with a steady flow of projects.</p>
+            </div>
+        </div>
+      </section>
 
-        <p class="mt-8 flex items-center justify-center gap-2">
-          <img class="h-[1.1875rem] w-[6.75rem]"
-            src="https://assets.madacsipeter.hu/webflow-logo.svg" alt="Webflow">
-          <span class="text-xl font-medium text-white">developer</span>
-        </p>
+      <div class="glow-anchor" aria-hidden="true">
+        <div class="glow"></div>
+      </div>
 
-        <p class="mt-3 text-[0.875rem] font-normal italic tracking-[0.08em]">Living inside Webflow since 2020
-        </p>
-
-        <div class="mt-8 flex items-center justify-center gap-2">
-          <a class="rounded-[0.125rem] transition-opacity hover:opacity-80 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-            href="https://www.linkedin.com/in/p%C3%A9ter-mad%C3%A1csi-ab28ab193/" target="_blank" rel="noopener noreferrer"
-            aria-label="Visit Peter Madacsi on LinkedIn">
-            <img class="h-6 w-6" src="https://assets.madacsipeter.hu/linkedin-icon.svg" alt="">
+      <section id="hire" class="hire block" aria-labelledby="hire-heading">
+        <h2 id="hire-heading" class="section-heading">Hire me</h2>
+        <div class="hire-lockup">
+          <img class="portrait" src="https://assets.madacsipeter.hu/profile.webp" alt="Portrait of Péter Madácsi" width="112" height="112" loading="lazy" decoding="async">
+          <img class="hire-mark" src="https://assets.madacsipeter.hu/logo.svg" alt="" width="114" height="56">
+        </div>
+        <p class="hire-copy">Got a build your team can't fit in this month, or want a developer you can hand projects to regularly? Send the design file and a deadline, and I'll reply with an estimate.</p>
+        <div class="hire-action">
+          <a class="btn-glass btn-glass--primary" href="mailto:madacsi.peter.98@gmail.com?subject=Project%20for%20Peter">madacsi.peter.98@gmail.com</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/p%C3%A9ter-mad%C3%A1csi-ab28ab193/" target="_blank" rel="noopener noreferrer" aria-label="Visit Péter Madácsi on LinkedIn">
+            <img src="https://assets.madacsipeter.hu/linkedin-icon.svg" alt="" width="24" height="24">
           </a>
-          <a class="rounded-[0.125rem] transition-opacity hover:opacity-80 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-            href="mailto:madacsi.peter.98@gmail.com" aria-label="Email Peter Madacsi">
-            <img class="h-6 w-6" src="https://assets.madacsipeter.hu/email-icon.svg" alt="">
+          <a href="mailto:madacsi.peter.98@gmail.com" aria-label="Email Péter Madácsi">
+            <img src="https://assets.madacsipeter.hu/email-icon.svg" alt="" width="24" height="24">
           </a>
         </div>
 
-        <div class="hire-faq">
-          <h3 class="hire-faq__title">FAQ</h3>
-          <dl class="hire-faq__list">
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">How much does a Webflow project cost?</dt>
-              <dd class="hire-faq__answer">The cost of a Webflow project can vary depending on the scope, complexity, and
-                specific features you need. Every project is unique, so the best way to get an accurate estimate is to
-                request a personalized quote based on your requirements. Reach out and let's talk about your project!</dd>
-            </div>
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">How long does it take to build the Webflow site?</dt>
-              <dd class="hire-faq__answer">Timelines vary by project, but a good rule of thumb is to allow about one working
-                day for each unique page. Based on this, you can estimate the overall timeline, with a minimum of 3 working
-                days for any project.</dd>
-            </div>
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">Do you create UI/UX design as well?</dt>
-              <dd class="hire-faq__answer">No, I focus exclusively on Webflow development. If you already have a design,
-                I'll translate it into a fully functional Webflow site. If you don't have a design yet, I can refer you to
-                a trusted design agency to get started.</dd>
-            </div>
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">Is Webflow an ideal choice for my website?</dt>
-              <dd class="hire-faq__answer">Webflow is a great fit for many types of websites, especially if you're looking
-                for a custom design, smooth animations, and easy content management. If you're unsure whether it suits your
-                project, feel free to reach out—I'll be happy to assess your needs and help you decide.</dd>
-            </div>
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">Can I easily update my site after it goes live?</dt>
-              <dd class="hire-faq__answer">Yes, absolutely. Webflow includes a built-in CMS and a content editing environment
-                that makes it simple to update content like text, images, and blog posts—no coding required. I'll also make
-                sure you're comfortable with the basics before launch.</dd>
-            </div>
-            <div class="hire-faq__item">
-              <dt class="hire-faq__question">Do you accept update requests to existing websites?</dt>
-              <dd class="hire-faq__answer">Yes, I do. For ongoing or flexible updates, I work on an hourly basis. If you have
-                a specific, clearly defined task, I can also offer a flat-rate price based on the scope.</dd>
-            </div>
+        <div id="faq" class="faq">
+          <h3 class="faq-label">FAQ</h3>
+          <dl class="faq-list">
+              <div class="faq-item">
+                <dt>Can you work white-label under our agency&#x27;s name?</dt>
+                <dd>Yes. I build under your brand, and I&#x27;m happy to sign your NDA before seeing any files. If you&#x27;d rather introduce me as part of your team, I can join client calls and your Slack too.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>What do you need from us to start?</dt>
+                <dd>A design file with the desktop layouts, plus tablet and mobile if you have them, along with fonts, assets and final or near-final copy. If there&#x27;s no mobile design, I&#x27;ll make it responsive using the desktop system. I go through the file before quoting and flag anything missing or unclear.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>Webflow or Astro: which do you recommend?</dt>
+                <dd>Honestly, Astro fits more and more projects. It&#x27;s faster, cheaper to run and easier to extend, and with Sanity the client still gets a friendly editor. Webflow still makes sense when the client&#x27;s team wants to build and change pages visually on their own. Either way, I build whichever one you need, and if the brief could go either way, I&#x27;ll tell you which I&#x27;d pick and why.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>How quickly can you deliver?</dt>
+                <dd>Allow about one working day per unique page, with a minimum of 3 working days per project. CMS templates and complex interactions add time, and that&#x27;s included in the estimate.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>How do you price agency work?</dt>
+                <dd>Defined builds get a fixed quote from the design file, in your currency. Ongoing support, small updates and overflow work are billed hourly. If you have a steady flow of projects, we can discuss a monthly retainer.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>How do we communicate?</dt>
+                <dd>I work in your Slack, Teams or email, send progress links as I go, and reply within a few hours on workdays.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>What time zone do you work in?</dt>
+                <dd>I&#x27;m based in Budapest, on CET/CEST (UTC+1/+2). That gives full overlap with UK and EU working hours, and a few hours of overlap with US East Coast mornings.</dd>
+              </div>
+              <div class="faq-item">
+                <dt>Do you also design, or fix existing sites?</dt>
+                <dd>I don&#x27;t design. I focus on development, so your designers&#x27; work stays as intended. I do take on existing Webflow sites: hourly for open-ended fixes, or a flat price for a clearly defined task.</dd>
+              </div>
           </dl>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
+    </main>
 
-  <footer class="mt-3 flex flex-col items-center px-3 pb-6 md:mt-6 md:px-6">
-    <a class="rounded-[0.125rem] transition-opacity hover:opacity-80 focus-visible:outline-[0.125rem] focus-visible:outline-offset-[0.25rem] focus-visible:outline-accent"
-      href="https://www.credential.net/6ee2d355-efd1-4747-ba7d-3b11a0d30200#acc.UlZK2kip" target="_blank"
-      rel="noopener noreferrer" aria-label="View Webflow certification">
-      <img src="https://assets.madacsipeter.hu/certification.svg"
-        alt="Webflow Way Certification" loading="lazy" decoding="async">
-    </a>
-    <p class="mt-4 text-center text-[0.75rem] text-foreground">
-      Copyright <span data-copyright-year></span> Péter Imre Madácsi
-    </p>
-  </footer>
-
+    <footer class="site-footer">
+      <a class="cert-link" href="https://www.credential.net/6ee2d355-efd1-4747-ba7d-3b11a0d30200#acc.UlZK2kip" target="_blank" rel="noopener noreferrer" aria-label="View Webflow certification">
+        <img src="https://assets.madacsipeter.hu/certification.svg" alt="Webflow Way Certification" width="96" height="96" loading="lazy" decoding="async">
+      </a>
+      <p class="copyright">Copyright <span data-copyright-year>2026</span> Péter Imre Madácsi</p>
+    </footer>
+  </div>
   <script type="module" src="./src/main.js"></script>
 </body>
 
