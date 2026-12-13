@@ -18,6 +18,10 @@
     color-scheme: dark;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   html,
   body {
     overflow-x: clip;
@@ -71,7 +75,10 @@
   }
 
   .page {
+    margin-inline: auto;
+    max-width: 80rem;
     padding: 0.75rem;
+    width: 100%;
   }
 
   .hero {
@@ -439,20 +446,27 @@
   }
 
   .live-link {
+    align-items: center;
     align-self: flex-start;
-    border-bottom: 0.0625rem solid var(--color-accent);
     color: var(--color-accent);
+    display: inline-flex;
     font-size: 0.875rem;
     font-weight: 600;
     letter-spacing: 0.04em;
     line-height: 1.2;
     min-height: 2.75rem;
-    padding-bottom: 0.125rem;
     text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .live-link span {
+    border-bottom: 0.0625rem solid currentColor;
+    padding-bottom: 0.125rem;
+    transition: border-color 0.2s ease;
   }
 
   .live-link:hover {
-    border-bottom-width: 0.125rem;
+    color: var(--color-white);
   }
 
   .live-link:active {
@@ -474,19 +488,49 @@
     margin: 3rem auto 0;
     max-width: 100%;
     position: relative;
+    right: -2rem;
     width: fit-content;
   }
 
   .hire-lockup .portrait {
     flex: none;
+    height: 4rem;
+    width: 4rem;
   }
 
   .hire-mark {
-    height: 7rem;
-    max-width: calc(100% - 8rem);
-    object-fit: contain;
-    object-position: left center;
+    height: 4rem;
     width: auto;
+  }
+
+  @media (width >= 30rem) {
+    .hire-lockup {
+      right: -2.75rem;
+    }
+
+    .hire-lockup .portrait,
+    .hire-mark {
+      height: 5.5rem;
+    }
+
+    .hire-lockup .portrait {
+      width: 5.5rem;
+    }
+  }
+
+  @media (width >= 36rem) {
+    .hire-lockup {
+      right: -3.5rem;
+    }
+
+    .hire-lockup .portrait,
+    .hire-mark {
+      height: 7rem;
+    }
+
+    .hire-lockup .portrait {
+      width: 7rem;
+    }
   }
 
   .hire-copy {
@@ -508,12 +552,9 @@
   }
 
   .socials a {
-    align-items: center;
     border-radius: 0.125rem;
-    display: inline-flex;
-    height: 2.75rem;
-    justify-content: center;
-    width: 2.75rem;
+    display: block;
+    line-height: 0;
   }
 
   .socials a:hover {
@@ -636,7 +677,7 @@
       grid-template-columns: repeat(4, 1fr);
     }
 
-    .panel-grid--facts .panel-item {
+    .panel-item {
       padding-inline: 1.25rem;
     }
 
@@ -676,10 +717,6 @@
 
     .hire {
       padding: 7rem 1.5rem;
-    }
-
-    .hire-lockup {
-      right: -2.5rem;
     }
 
     .site-footer {
