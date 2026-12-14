@@ -12,7 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/styles.css?v=ab589719">
+  <link rel="stylesheet" href="./assets/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./assets/styles.css?v=4732aa7c">
   <!-- PostHog -->
   <script>
     !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Li Ai init Qi Yi Rr Ji tn Zi capture calculateEventProperties an register register_once register_for_session unregister unregister_for_session cn getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync dn identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty ln nn createPersonProfile setInternalOrTestUser hn Vi pn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing en debug Lr un getPageViewId captureTraceFeedback captureTraceMetric Ui".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -44,19 +45,31 @@
             <a class="btn-glass btn-glass--primary" href="mailto:madacsi.peter.98@gmail.com?subject=Project%20for%20Peter">Send a project brief</a>
             <a class="btn-glass btn-glass--secondary" href="#work">See recent builds</a>
           </div>
-          <div class="stats">
-            <div class="stat">
-              <p class="stat-num">7 years</p>
-              <p class="stat-label">building websites</p>
+          <div class="proof swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <blockquote class="proof-line">
+                  <p>“Quality work, delivered when promised. That’s rare, and it’s why we keep working with him.”</p>
+                  <footer>Tamás Zelizi, Duotone</footer>
+                </blockquote>
+              </div>
+              <div class="swiper-slide">
+                <blockquote class="proof-line">
+                  <p>“We promise our clients a launch date with confidence, because Péter delivers on time and to a high standard.”</p>
+                  <footer>Olivér Tasnádi, Tasnadi</footer>
+                </blockquote>
+              </div>
+              <div class="swiper-slide">
+                <p class="proof-line">7 years building websites, from your design file through to launch.</p>
+              </div>
+              <div class="swiper-slide">
+                <p class="proof-line">40+ sites shipped for agencies, in Astro and Webflow.</p>
+              </div>
+              <div class="swiper-slide">
+                <p class="proof-line">3 years with the same agency, project after project.</p>
+              </div>
             </div>
-            <div class="stat">
-              <p class="stat-num">40+</p>
-              <p class="stat-label">sites shipped</p>
-            </div>
-            <div class="stat">
-              <p class="stat-num">3 years</p>
-              <p class="stat-label">with the same agency</p>
-            </div>
+            <div class="swiper-pagination"></div>
           </div>
         </div>
       </section>
@@ -340,7 +353,8 @@
       <p class="copyright">Copyright <span data-copyright-year>2026</span> Péter Imre Madácsi</p>
     </footer>
   </div>
-  <script type="module" src="./src/main.js"></script>
+  <script src="./assets/swiper/swiper-bundle.min.js"></script>
+  <script type="module" src="./src/main.js?v=7eb00411"></script>
 </body>
 
 </html>
